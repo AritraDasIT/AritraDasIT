@@ -11,9 +11,9 @@
 💫 About Me:
 <br>🌱 I’m currently learning Cloud Devops.<br>
 💬 Ask me about Full stack , Python.<br>
-🔭 I’m currently working at Bharat-Intern and CodSoft  as a Intern.
+🔭 I’m currently working at Accenture and CodSoft  as a Intern.
 <br>📝 I regularly write articles on  [https://medium.com/@aritradas.stthomasit] .
-<br>📫 How to reach me aritradas.stthomasit@gmail.com .
+<br>📫 How to reach me itdasaritra2001@gmail.com .
 <br>📄 Know about my experiences https://www.guvi.in/aritradasstthomasit07<br>
 
 
