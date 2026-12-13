@@ -1,4 +1,4 @@
-<img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/c05fa27c-7376-4f82-be9a-f723cdd21ad5" />
+<img width="4096" height="1024" alt="image" src="https://github.com/user-attachments/assets/d361dfa4-5c0e-43f7-94de-782cea2721f2" />
 
 
 <h1 align="center">Hi 👋, I'm Aritra Das</h1>
